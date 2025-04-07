@@ -81,10 +81,19 @@ Troubleshooting:
     * Verify .wav file is present and the path matches.
 - Using Linux/Mac?
     * Change the music file paths to match your OS format.
+
+===========================
+Ideas for Improvement:
+===========================
+- Replace hardcoded file paths with dynamic ones or relative resources.
+- Add GUI (Swing/JavaFX) for better interaction.
+- Save user choices to files.
+- Add difficulty, puzzles, or randomness.
+
 ===========================
 Replay Value: HIGH
 Humor Level: Absurd
-Meme Factor: Certified 
+Meme Factor: Certified Dank
 ===========================
 
 Created with love, memes, and squid games.
